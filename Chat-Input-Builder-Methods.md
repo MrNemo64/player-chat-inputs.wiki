@@ -155,11 +155,11 @@ Not using this method is the same as using it like this:
 Sets the other input process to be chained when this one ends
 ### Parameters
 * toChain: The PlayerChatInput to be started when this one ends
-* after: All the ***[EndReason] after wich the input process specified is runned
+* after: All the [EndReason](https://github.com/MrNemo64/player-inputs/wiki/Chat-Input-End-Reason) after wich the input process specified is runned
 ### Returns
 The builder
 ### Aditional information
-***[EndReason.PLAYER_DISCONECTS] Is not a valid option to chain after. If given as parameter it will be skiped
+[EndReason.PLAYER_DISCONECTS](https://github.com/MrNemo64/player-inputs/wiki/Chat-Input-End-Reason#player_disconects) Is not a valid option to chain after. If given as parameter it will be skiped
 
 ***
 ## onExpire
