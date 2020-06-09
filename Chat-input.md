@@ -1,0 +1,1 @@
+The chat input api allows you to get any type of data sent by the player using its chat
