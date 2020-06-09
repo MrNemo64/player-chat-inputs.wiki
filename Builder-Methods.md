@@ -14,11 +14,11 @@ The PlayerChatInputBuilder is a generic glass. The type specifies must be the sa
 ### Description
 Sets the code to be ejecuted if the player sends an invalid input
 ### Parameters
-* onInvalidInput: A bifunction that takes as parameters the player in the input process and the string that the player sent in the chat. If the bifunction returns true and the player has sent an invalid input, the message setted with ***[invalidInputMessage]will be sent unless it's null
+* onInvalidInput: A bifunction that takes as parameters the player in the input process and the string that the player sent in the chat. If the bifunction returns true and the player has sent an invalid input, the message setted with [invalidInputMessage](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#invalidInputMessage) will be sent unless it's null
 ### Returns
 The builder
 ### Aditional information
-This method is runned if the bifunction of ***[isValidInput] returns false.
+This method is runned if the bifunction of [isValidInput](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#isvalidinput) returns false.
 Not using this method is the same as using it like this:
 `builder.onInvalidInput((p, mes) -> true);`
 
@@ -48,7 +48,7 @@ Sets the code to be ejecuted to convert the string inputed to the type of the Pl
 ### Returns
 The builder
 ### Aditional information
-This method is runned if the bifunction of ***[isValidInput] returns true
+This method is runned if the bifunction of [isValidInput](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#isvalidinput) returns true
 Not using this method is the same as using it like this:
 `builder.setValue((p, mes) -> defValue);`
 defValue is the value setted with ***, null if this method was not used
@@ -59,11 +59,11 @@ defValue is the value setted with ***, null if this method was not used
 ### Description
 Sets the code to be runned when the player inputs a valid input
 ### Parameters
-* onFinish: A biconsumer that takes as parameters the player in the input process and the value converted by ***[setValue]
+* onFinish: A biconsumer that takes as parameters the player in the input process and the value converted by [setValue](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#setValue)
 ### Returns
 The builder
 ### Aditional information
-This method is runned after ***[setValue]
+This method is runned after [setValue](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#setValue)
 Not using this method is the same as using it like this:
 `builder.onFinish((p, val) -> {});`
 
@@ -125,7 +125,7 @@ Not using this method is the same as using it like this:
 ## defaultValue
 `defaultValue(@Nullable U def)`
 ### Description
-Sets the default value that the PlayerChatInput class will have. This value will be overwritten when the bifunction of ***[setValue] is runned
+Sets the default value that the PlayerChatInput class will have. This value will be overwritten when the bifunction of [setValue](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#setValue) is runned
 ### Parameters
 * def: The default value.
 ### Returns
@@ -144,7 +144,7 @@ Specifies if, in case of invalid input, more inputs will be expected
 ### Returns
 The builder
 ### Aditional information
-Before asking for another input, ***[onInvalidInput] will be runned and, if ***[invalidInputMessage] was not set to null, the invalid input message will be sent
+Before asking for another input, [onInvalidInput](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#onInvalidInput) will be runned and, if [invalidInputMessage](https://github.com/MrNemo64/player-inputs/wiki/Builder-Methods#invalidInputMessage) was not set to null, the invalid input message will be sent
 Not using this method is the same as using it like this:
 `builder.repeat(true);`
 
